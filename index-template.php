@@ -31,25 +31,36 @@
  </section>
 
  <!-- article -->
-  <section id="Articles">
+ 
+<section id="Articles">
+    <h3>Les Articles</h3>
 
-<h3> les Articles</h3>
-<?php foreach($project as $pro):?>
-<div class="produit">
-    <!-- produit 1 -->
-     <div class="produit1">
-        <img src="<?= htmlspecialchars($pro['image']) ?>" alt="Produit">
-        <h4> <?=htmlspecialchars($pro["titre"]) ?></h4>
-        <p><?=$pro["Description"]?></p>
-         <p> <?=$pro["prix"]?></p>
-         <label for="">Quantite</label>
-         <input type="number">
-          <a href="#">ajouter au Panier</a>
-          
+    <div class="produits">
+
+        <?php foreach ($project as $pro): ?>
+
+            <div class="produit">
+
+                <img src="<?= htmlspecialchars($pro['image']) ?>" alt="Produit">
+
+                <h4><?= htmlspecialchars($pro["titre"]) ?></h4>
+
+                <p><?= htmlspecialchars($pro["Description"]) ?></p>
+
+                <p><?= htmlspecialchars($pro["prix"]) ?></p>
+
+                <label>Quantité</label>
+                <input type="number" min="1" value="1">
+
+                <a href="#">Ajouter au panier</a>
+
+            </div>
+
+        <?php endforeach; ?>
+
     </div>
-</div>
-   <?php endforeach ?>
-  </section>
+</section>
+
 
 </body>
 </html>
